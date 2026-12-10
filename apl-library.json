@@ -3,7 +3,7 @@
  "package": "rvv",
  "version": "1.0.0",
  "title": "مكتبة rvv للغة APL",
- "description": "مكتبة rvv للغة APL. كلمات عربية للغة APL تلف حزمة rvv.",
+ "description": "توليد تعليمات متجهات RISC-V بأسماء عربية: السجلات والعمليات.",
  "entry": "rvv_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
